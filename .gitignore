@@ -107,3 +107,7 @@ InitTestScene*.unity*
 
 # QRコード作成シーンの書き出し先(PNG・印刷シート・cards.csv)
 /QRCards/
+
+.env
+.env.*
+!.env.example
